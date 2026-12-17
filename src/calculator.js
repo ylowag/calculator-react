@@ -20,10 +20,17 @@ export function divide(a, b) {
   return a / b
 }
 
-const operations = { add, subtract, multiply, divide }
+
+
+export function power(a, b) {
+  return a ** b
+}
+
+const operations = { add, subtract, multiply, divide, power }
+
 
 /**
- * Виконує операцію за її назвою: add, subtract, multiply, divide.
+ * Виконує операцію за її назвою: add, subtract, multiply, divide, power.
  */
 export function calculate(op, a, b) {
   const fn = operations[op]
